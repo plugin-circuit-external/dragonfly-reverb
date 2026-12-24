@@ -1,0 +1,40 @@
+title = "Dragonfly Reverb"
+description = "Reverb"
+authors = ["Michael Willis", "Rob van den Berg"]
+license = "GPL-3.0-or-later"
+homepage = "https://michaelwillis.github.io/dragonfly-reverb/"
+
+[bundle.dragonfly-hall-reverb]
+title = "Dragonfly Hall Reverb"
+description = "Reverb with the sound of a concert hall"
+
+[bundle.dragonfly-room-reverb]
+title = "Dragonfly Room Reverb"
+description = "Reverb with the sound of a room"
+
+[bundle.dragonfly-plate-reverb]
+title = "Dragonfly Plate Reverb"
+description = "Reverb with the sound of a plate"
+
+[bundle.dragonfly-early-reflections]
+title = "Dragonfly Early Reflections"
+description = "The first reflections of a room, without the reverb after them"
+
+[upstream]
+repository = "https://github.com/michaelwillis/dragonfly-reverb"
+commit = "faf0322e8d3d44cdf998e19a037aacba25231dcc"
+changes = "Built for WebAssembly, with the editor as a separate web module."
+
+[[component]]
+name = "Bitstream Vera Sans"
+kind = "font"
+license = "Bitstream-Vera"
+paths = ["common/Bitstream_Vera_Sans_Regular.cpp", "common/Bitstream_Vera_Sans_Regular.hpp"]
+notice = ["common/bitstream_vera_sans/COPYRIGHT.TXT"]
+
+[[component]]
+name = "Freeverb3"
+license = "GPL-2.0-or-later"
+copyright = ["Copyright (C) 2006-2018 Teru Kamogashira", "Copyright (C) 2003-2010 Fons Adriaensen", "Copyright (C) 2000 Jezar at Dreampoint", "Copyright (C) 1977-1978 David Griesinger"]
+paths = ["common/freeverb"]
+notice = ["common/freeverb/COPYING"]
