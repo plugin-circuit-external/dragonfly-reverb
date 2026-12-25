@@ -95,6 +95,7 @@ protected:
 
 private:
     DragonflyReverbDSP dsp;
+    bool hasRun = false; // since the last activate()
     DISTRHO_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR(DragonflyReverbPlugin)
 };
 

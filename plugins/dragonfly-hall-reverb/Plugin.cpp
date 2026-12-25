@@ -88,9 +88,16 @@ void DragonflyReverbPlugin::setState(const char* key, const char* value) {
 
 void DragonflyReverbPlugin::activate() {
   sampleRateChanged(getSampleRate());
+
+  // A host that resets the plugin wants no tail from before. Not at the first start: muting also restarts the modulation
+  if (hasRun) {
+    dsp.mute();
+    hasRun = false;
+  }
 }
 
 void DragonflyReverbPlugin::run(const float** inputs, float** outputs, uint32_t frames) {
+  hasRun = true;
   dsp.run(inputs, outputs, frames);
 }
 

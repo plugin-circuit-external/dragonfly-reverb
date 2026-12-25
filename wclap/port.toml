@@ -23,7 +23,7 @@ description = "The first reflections of a room, without the reverb after them"
 [upstream]
 repository = "https://github.com/michaelwillis/dragonfly-reverb"
 commit = "faf0322e8d3d44cdf998e19a037aacba25231dcc"
-changes = "Built for WebAssembly, with the editor as a separate web module."
+changes = "Built for WebAssembly, with the editor as a separate web module. A reset by the host clears the tail."
 
 [[component]]
 name = "Bitstream Vera Sans"
